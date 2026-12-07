@@ -8,4 +8,9 @@ Personal portfolio website: https://TreyPatrick.github.io/portfolio/
 - Added a real contact line with my Miami email, GitHub, and LinkedIn.
 - Added Projects entries for Sava Golf and my API Corp internship work (Power BI revenue analysis and customer portal improvements).
 - Reordered the sections to put Education at the front.
+  ## Skills
+
+- Tableau: calculated fields, parameters, aggregation fixes, geographic mapping
+- Data cleaning and validation on public BLS and cost-of-living data
+- Data visualization and communicating findings to a non-technical audience
 
